@@ -1,1 +1,2 @@
-Version 1 - Hello DevOps
+Version 2 - Hello DevOps
+Added Jenkins and Git concepts.
